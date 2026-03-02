@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1772465670 source:c:\users\bilal\documents\courses\c\projects\number_guess\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
